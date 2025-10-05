@@ -1,0 +1,21 @@
+div{
+    height: 200px;
+    width: 200px;
+}
+.contenedor1{
+    background-color: red;
+    border: 10px solid black;
+}
+.contenedor2{
+    background-color: green;
+    border-width: 20px 10px 20px 10px;
+    border-style: solid;
+    border-color: purple;
+}
+.contenedor3{
+    background-color: yellow;
+    border: 10px solid blue;
+}
+p{
+    margin-top: 0px;
+}

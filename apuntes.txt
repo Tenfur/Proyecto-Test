@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Birthday</title>
+</head>
+<body>
+    <h1>It's My Birthday!</h1>
+    <h1 class = "titulo">Este es otro titulo</h1>
+    <h1>El utlimo titulo</h1>
+    <h2>On the 12th May</h2>
+    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB2HDVFo45tHZt9v9OxeyFL4jUJxo9cWm4Eg&s" class = "imagen" />
+    <h3>What to bring:</h3>
+    <ul>
+        <li>Baloons (I love baloons)</li>
+        <li>Cake (I'm really good at eating)</li>
+        <li>An appetite (There will be lots of food)</li>
+    </ul>
+    <h3 class = "titulo">This is where you need to go:</h3>
+    <a href = "https://www.google.com/maps/place/Central+Park/@40.7825547,-73.9681583,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2589a018531e3:0xb9df1f7387a94119!8m2!3d40.7825547!4d-73.9655834!16zL20vMDljN3Y?entry=ttu&g_ep=EgoyMDI1MDkyMy4wIKXMDSoASAFQAw%3D%3D" target = "_blank" >Google map link</a>
+    
+    
+</body>
+</html>
